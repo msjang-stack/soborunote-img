@@ -1,0 +1,168 @@
+{
+  "date": "2027-01-01",
+  "account": "mint.cherry.lab",
+  "format": "첫 인스타 릴스 단독 테스트 (숫자 대립형, 무음 자막 완결형)",
+  "subject": "미스트랄 $1 vs $51 — IMO 42/42 만점, 비용 50배 차이",
+  "brief": "민트 #657 타임코드 대본 / 2026-12-28 확정 편성(1/1부터 화·금 릴스 단독)",
+  "video": {
+    "file": "mistral-reel-1080x1920.mp4",
+    "bytes": 10013720,
+    "sha256_16": "bb8c9763e35debb3",
+    "container": "mov,mp4,m4a,3gp,3g2,mj2",
+    "duration_s": 16.0,
+    "video": {
+      "codec": "h264",
+      "profile": "High",
+      "width": 1080,
+      "height": 1920,
+      "pix_fmt": "yuv420p",
+      "fps": "30/1",
+      "nb_frames": 480,
+      "start_time": "0.000000",
+      "bit_rate": "4996207"
+    },
+    "audio": {
+      "codec": "aac",
+      "channels": 2,
+      "sample_rate": "44100",
+      "start_time": "0.000000",
+      "note": "anullsrc 무음 트랙, 양쪽 스트림 start_time 0.000 정렬"
+    },
+    "faststart": true,
+    "full_decode_check": "ffmpeg -v error -i ... -f null - → 오류 출력 없음"
+  },
+  "timeline": [
+    {
+      "t": "0.0-2.0",
+      "beat": "후킹",
+      "text": "수학올림피아드 42점 만점. 두 AI 다 만점이었습니다.",
+      "visual": "42점 카운트업 + 칩 2개"
+    },
+    {
+      "t": "2.0-5.0",
+      "beat": "전환",
+      "text": "그런데 든 비용이 달랐습니다.",
+      "visual": "42/42 카드 2장 + 비용 바 1:51"
+    },
+    {
+      "t": "5.0-9.0",
+      "beat": "공식 캡처",
+      "text": "미스트랄 5 플래시 1달러 미만 vs 클로드 페이블 5 51달러",
+      "visual": "mistral.ai 원문 캡처 Ken Burns(중심 push → 핵심 문장 펀치인) + 형광 강조 + 카드 내 '미스트랄 발표 기준' 라벨 스트립 + $1 미만 vs $51"
+    },
+    {
+      "t": "9.0-13.0",
+      "beat": "디스커버리",
+      "text": "프랑스 미스트랄은 과학자용 오픈 AI 팀까지 만들었습니다.",
+      "visual": "공식 발표 히어로 캡처 + 4줄 정보"
+    },
+    {
+      "t": "13.0-16.0",
+      "beat": "질문",
+      "text": "같은 만점, 비용은 50배 차이. 여러분은 어느 쪽에 거시겠습니까?",
+      "visual": "50배 카운트업 + 1:51 바 재확인"
+    }
+  ],
+  "design": {
+    "tone": "A형 다크 에디토리얼 (bg #0C0F14~#141A26, accent #3FE0C5, white #F2F5F9)",
+    "font": "Noto Sans CJK KR Bold/Regular (시스템 폰트, 깨짐 없음)",
+    "motion": "장면별 페이드 0.10s·카운트업·바 채우기·Ken Burns·호흡 스케일(42점/50배)·화면 전체를 흐르는 저휘도 글로우",
+    "safe_area": "콘텐츠 x 80~950(우측 130px 비움) / y 252~1486(상단 220·하단 400px 비움)",
+    "fixed_chrome": "좌상단 mint.cherry.lab 필, 우상단 01/05, 하단 출처·'미스트랄 발표 기준'"
+  },
+  "cover": {
+    "file": "cover.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "grid_check": "1:1 중앙 크롭(y 420~1500)과 3:4 크롭 모두 '42점 만점' + '1달러 미만 / vs 51달러'가 잘리지 않음 (previews/cover-crops.png로 확인)"
+  },
+  "files_local": "work/ig-2027-01-01/",
+  "files": [
+    "mistral-reel-1080x1920.mp4",
+    "cover.png",
+    "preview-sheet.png",
+    "frame-01.png",
+    "frame-02.png",
+    "frame-03.png",
+    "frame-04.png",
+    "frame-05.png",
+    "caption.txt",
+    "build.py"
+  ],
+  "upload": {
+    "repo": "msjang-stack/soborunote-img",
+    "path": "ig-2027-01-01/",
+    "commits": [
+      "e35e177 (1차)",
+      "f03dafc (수정판)",
+      "5a78a34 (최종 — 캡처 확대 언샤프 보정)"
+    ],
+    "raw": {
+      "mistral-reel-1080x1920.mp4": "https://raw.githubusercontent.com/msjang-stack/soborunote-img/main/ig-2027-01-01/mistral-reel-1080x1920.mp4",
+      "cover.png": "https://raw.githubusercontent.com/msjang-stack/soborunote-img/main/ig-2027-01-01/cover.png",
+      "preview-sheet.png": "https://raw.githubusercontent.com/msjang-stack/soborunote-img/main/ig-2027-01-01/preview-sheet.png"
+    },
+    "http": {
+      "mistral-reel-1080x1920.mp4": 200,
+      "cover.png": 200,
+      "preview-sheet.png": 200
+    },
+    "sha_match_at_commit_f03dafc": true,
+    "note": "raw.githubusercontent.com/main 경로는 CDN 캐시로 5~10분간 직전 리비전을 내려줄 수 있음. 내용 검증은 커밋 SHA(f03dafc) 경로로 완료.",
+    "final_commit": "5a78a34",
+    "sha_match_at_commit_5a78a34": true,
+    "verify": "raw.githubusercontent.com/msjang-stack/soborunote-img/5a78a34/ig-2027-01-01/{2MP4,cover,preview-sheet} = HTTP 200 + SHA-256 일치"
+  },
+  "fact_check": {
+    "source_url": "https://mistral.ai/news/mistral-discovery/",
+    "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+    "published": "2026-12-22 (페이지 표기 December 22, 2026)",
+    "imo_quote": "For this year's International Mathematical Olympiad (IMO), Mistral 5 Flash and Claude Fable 5 both earned a perfect 42/42, for less than $1 for Flash versus $51 for Claude.",
+    "nano_quote": "Mistral 5 Nano, produced four solutions to Erdős problems on a student laptop for under $3 … cleared the gold-medal threshold of 29 points for just about $2.",
+    "team_quote": "a new research team and partnership inside Mistral dedicated to scientific discovery … numbers a dozen scientists",
+    "open_quote": "we release what underpins our results: methodologies, datasets, and thinking traces",
+    "partners_quote": "Through partnerships with CNRS, INRIA, universities, CERN, ASML and Samsung",
+    "sandbox": "All trials ran in sandboxed environments with no web access and no tools, judged by an independent frontier model",
+    "disclaimer": "모든 수치는 미스트랄 발표 기준, 외부 재검증 아님 — 영상·캡션에 명시",
+    "blog_url": "https://soborunote.blogspot.com/2026/12/1-vs-51-ai.html (HTTP 200 확인)"
+  },
+  "capture": {
+    "official_imo": "work/ig-2027-01-01/assets/imo-crop.png (924x470, mistral.ai 원문 'Frontier intelligence on a budget' 문단)",
+    "official_hero": "work/ig-2027-01-01/assets/hero-crop.png (990x556, 같은 발표 히어로 이미지, 하단 날짜 캡션 크롭)",
+    "source_pdf": "페이지를 headless Chrome(PDF)으로 렌더 후 3x 래스터해 고해상도 확보 시도 → 최종본은 12/28에 확보한 원본 캡처(브라우저 2x) 사용",
+    "7s_frame_note": "카드 하단 라벨 스트립(카드 안)에 '미스트랄 발표 기준' 고정 표기 + 강조 박스로 핵심 문장 지목",
+    "sharpness": "장면3 펀치인(확대 1.31x)에서 텍스트 뭉개짐 완화를 위해 LANCZOS 확대 + UnsharpMask(radius 1.3, 85%) 적용"
+  },
+  "timing_measured": {
+    "start_kst": "2027-01-01 08:41:02",
+    "first_render_stills": "08:47",
+    "final_mp4": "09:11",
+    "preview_sheet": "09:12",
+    "upload_push": "09:12",
+    "qa_done_kst": "09:17",
+    "total_to_upload_min": 31,
+    "notes": "제작 1회차 실측. 기존 12/28 자산(공식 캡처) 재사용으로 원문 재캡처 시간을 줄였고, 실제 소요는 스크립트 작성·레이아웃 반복(08:46~09:05), 영상 렌더 자체는 18초(480프레임).",
+    "final_qa_kst": "2027-01-01 09:17",
+    "total_min_to_upload": 34,
+    "render_cost": "480프레임 렌더+인코딩 2회(분할) 합계 약 20초; 1차 08:47~ 첫 MP4 09:09, 최종 MP4 09:15"
+  },
+  "public_rules": {
+    "no_internal_names": "체리·민트·주인님·MS·시루 등 내부 호칭 미사용",
+    "no_personal_info": "개인정보·계정 정보 없음",
+    "not_posted": "직접 게시하지 않음 — 09:00 승인 요청은 메인이 전송"
+  },
+  "files_bytes": {
+    "mistral-reel-1080x1920.mp4": 10013720,
+    "cover.png": 2056422,
+    "preview-sheet.png": 844295,
+    "frame-01.png": 1383354,
+    "frame-02.png": 1508728,
+    "frame-03.png": 1756396,
+    "frame-04.png": 1392274,
+    "frame-05.png": 1492801,
+    "caption.txt": 1182,
+    "meta.json": 6999
+  }
+}
