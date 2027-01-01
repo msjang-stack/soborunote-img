@@ -6,8 +6,8 @@
   "brief": "민트 #657 타임코드 대본 / 2026-12-28 확정 편성(1/1부터 화·금 릴스 단독)",
   "video": {
     "file": "mistral-reel-1080x1920.mp4",
-    "bytes": 10013720,
-    "sha256_16": "bb8c9763e35debb3",
+    "bytes": 9775727,
+    "sha256_16": "2fff8b36c2fa4717",
     "container": "mov,mp4,m4a,3gp,3g2,mj2",
     "duration_s": 16.0,
     "video": {
@@ -19,14 +19,17 @@
       "fps": "30/1",
       "nb_frames": 480,
       "start_time": "0.000000",
-      "bit_rate": "4996207"
+      "bit_rate": "4877209"
     },
     "audio": {
       "codec": "aac",
       "channels": 2,
       "sample_rate": "44100",
       "start_time": "0.000000",
-      "note": "anullsrc 무음 트랙, 양쪽 스트림 start_time 0.000 정렬"
+      "note": "anullsrc 무음 트랙, 양쪽 스트림 start_time 0.000 정렬",
+      "duration": "15.998549",
+      "bit_rate": "2089",
+      "nb_frames": "690"
     },
     "faststart": true,
     "full_decode_check": "ffmpeg -v error -i ... -f null - → 오류 출력 없음"
@@ -68,7 +71,7 @@
     "font": "Noto Sans CJK KR Bold/Regular (시스템 폰트, 깨짐 없음)",
     "motion": "장면별 페이드 0.10s·카운트업·바 채우기·Ken Burns·호흡 스케일(42점/50배)·화면 전체를 흐르는 저휘도 글로우",
     "safe_area": "콘텐츠 x 80~950(우측 130px 비움) / y 252~1486(상단 220·하단 400px 비움)",
-    "fixed_chrome": "좌상단 mint.cherry.lab 필, 우상단 01/05, 하단 출처·'미스트랄 발표 기준'"
+    "fixed_chrome": "우상단 01/05, 하단 출처·'미스트랄 발표 기준' (좌상단 mint.cherry.lab 필 배지는 2027-01-01 수정판에서 제거)"
   },
   "cover": {
     "file": "cover.png",
@@ -89,7 +92,8 @@
     "frame-04.png",
     "frame-05.png",
     "caption.txt",
-    "build.py"
+    "build.py",
+    "make_preview_sheet.py"
   ],
   "upload": {
     "repo": "msjang-stack/soborunote-img",
@@ -97,7 +101,8 @@
     "commits": [
       "e35e177 (1차)",
       "f03dafc (수정판)",
-      "5a78a34 (최종 — 캡처 확대 언샤프 보정)"
+      "5a78a34 (최종 — 캡처 확대 언샤프 보정)",
+      "ea2b8e6 (수정판 — 좌상단 계정 필 제거)"
     ],
     "raw": {
       "mistral-reel-1080x1920.mp4": "https://raw.githubusercontent.com/msjang-stack/soborunote-img/main/ig-2027-01-01/mistral-reel-1080x1920.mp4",
@@ -111,9 +116,10 @@
     },
     "sha_match_at_commit_f03dafc": true,
     "note": "raw.githubusercontent.com/main 경로는 CDN 캐시로 5~10분간 직전 리비전을 내려줄 수 있음. 내용 검증은 커밋 SHA(f03dafc) 경로로 완료.",
-    "final_commit": "5a78a34",
+    "final_commit": "ea2b8e6",
     "sha_match_at_commit_5a78a34": true,
-    "verify": "raw.githubusercontent.com/msjang-stack/soborunote-img/5a78a34/ig-2027-01-01/{2MP4,cover,preview-sheet} = HTTP 200 + SHA-256 일치"
+    "verify": "raw.githubusercontent.com/msjang-stack/soborunote-img/ea2b8e6 및 main의 ig-2027-01-01/{mp4,cover,preview-sheet} = HTTP 200 + 바이트·SHA-256 일치",
+    "sha_match_at_commit_ea2b8e6": true
   },
   "fact_check": {
     "source_url": "https://mistral.ai/news/mistral-discovery/",
@@ -154,15 +160,30 @@
     "not_posted": "직접 게시하지 않음 — 09:00 승인 요청은 메인이 전송"
   },
   "files_bytes": {
-    "mistral-reel-1080x1920.mp4": 10013720,
-    "cover.png": 2056422,
-    "preview-sheet.png": 844295,
-    "frame-01.png": 1383354,
-    "frame-02.png": 1508728,
-    "frame-03.png": 1756396,
-    "frame-04.png": 1392274,
-    "frame-05.png": 1492801,
+    "mistral-reel-1080x1920.mp4": 9775727,
+    "cover.png": 2051274,
+    "preview-sheet.png": 819349,
+    "frame-01.png": 1384509,
+    "frame-02.png": 1505515,
+    "frame-03.png": 1710001,
+    "frame-04.png": 1358477,
+    "frame-05.png": 1440225,
     "caption.txt": 1182,
-    "meta.json": 6999
+    "make_preview_sheet.py": 3184,
+    "build.py": 31227,
+    "meta.json": 9042
+  },
+  "revision": {
+    "requested": "2027-01-01 KST, MS 님 피드백(#76173) '좌상단 민트체리랩 빼는게 나을듯'",
+    "changed": "커버(cover.png)와 전 영상 씬(01~05)의 좌상단 '• mint.cherry.lab' 필 배지 제거. 우상단 01/05, '미스트랄 발표 기준' 라벨, 하단 출처 줄, 자막·그래픽·모션은 그대로.",
+    "rebuild": [
+      "cover.png",
+      "mistral-reel-1080x1920.mp4",
+      "frame-01~05.png",
+      "preview-sheet.png"
+    ],
+    "note": "계정 필 제거로 x 80~440·y 252~314 영역만 이전본과 달라짐(나머지 픽셀 동일 수준). 프리뷰시트 상단 제목의 'mint.cherry.lab'은 내부 QA 시트 라벨이며 영상 화면에는 없음.",
+    "asset_commit": "ea2b8e6",
+    "kst": "2027-01-01 09:30"
   }
 }
